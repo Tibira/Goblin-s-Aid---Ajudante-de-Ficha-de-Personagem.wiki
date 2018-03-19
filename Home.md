@@ -111,7 +111,7 @@ Abaixo é apresentado os requisitos não-funcionais do sistema.
 </tr>
 <tr>
 <td> Realizar Testes e Correções </td>
-<td> </td><td> </td><td> </td><td> X </td><td> X </td><td> X </td><td> X </td><td> X </td><td> X </td><td> X </td>
+<td> </td><td> </td><td> </td><td> </td><td> X </td><td> X </td><td> X </td><td> X </td><td> X </td><td> X </td>
 </tr>
 <tr>
 <td> Viabilizar Hospedagem do Sistema </td>
