@@ -29,6 +29,8 @@ Os objetivos especifico desse projeto são:
 * Iniciar Desenvolvimento da Área de Usuários.
 * Iniciar Desenvolvimento do Aplicativo.
 * Realizar Testes e Correções.
+* Viabilizar Hospedagem do Sistema
+* Hospedar Sistema.
 
 ## Requisitos
 
