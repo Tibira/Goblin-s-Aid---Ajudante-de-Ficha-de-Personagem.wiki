@@ -17,11 +17,12 @@ O projeto também tem o intuito de ajudar os jogadores a consultar suas duvidas 
 
 ### Geral
 
-O Objetivo do projeto é entregar um programa ao publico em português que ajude os usuários a completar e administrar suas fichas com mais rapidez e clareza.
+O Objetivo do projeto é entregar um programa ao publico em português que ajude os usuários a completar e administrar suas fichas com rapidez e clareza, permita a pesquisa de elementos do jogo e da ficha de forma mais clara e contem a mobilidade do aplicativo.
 
 ### Especifico
 
 Os objetivos especifico desse projeto são:
+
 * Desenvolver Diagrama de caso de uso.
 * Desenvolver Diagrama ER.
 * Implementar Banco de Dados.
@@ -43,7 +44,7 @@ Abaixo é apresentado os requisitos funcionais do sistema.
 * [RF 04] O usuário pode criar fichas de RPG.
 * [RF 05] O usuário pode editar suas fichas de RPG seguindo certas limitações (Regras do Jogo).
 * [RF 06] O usuário pode administrar suas fichas de RPG.
-* [RF 07] O usuário pode fazer consultas de magias e status independente das limitações.
+* [RF 07] O usuário pode fazer consultas de magias e elementos da ficha independente das limitações.
 
 
 ### Não-Funcionais
@@ -56,6 +57,7 @@ Abaixo é apresentado os requisitos não-funcionais do sistema.
 * [RNF 04] Aplicativo terá API's de conversação.
 
 ### Cronograma
+
 <table>
 <tr>
 <td></td>
@@ -84,7 +86,11 @@ Abaixo é apresentado os requisitos não-funcionais do sistema.
 </tr>
 <tr> 
 <td> Implementar do Banco de Dados </td>
-<td> </td><td> </td><td> X </td><td> X </td><td> </td><td> </td><td> </td><td> X </td><td> X </td><td> X </td>
+<td> </td><td> </td><td> X </td><td> X </td><td> X </td><td> </td><td> </td><td> </td><td> </td><td> </td>
+</tr>
+<tr> 
+<td> Complementar o Banco de Dados </td>
+<td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> X </td><td> X </td><td> X </td>
 </tr>
 <tr>
 <td> Desenvolvimento dos CRUDs </td>
