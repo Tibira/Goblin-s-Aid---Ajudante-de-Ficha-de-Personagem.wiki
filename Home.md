@@ -90,7 +90,7 @@ Abaixo é apresentado os requisitos não-funcionais do sistema.
 </tr>
 <tr> 
 <td> Complementar o Banco de Dados </td>
-<td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> X </td><td> X </td><td> X </td>
+<td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> X </td><td> X </td><td> X </td><td> X </td>
 </tr>
 <tr>
 <td> Desenvolvimento dos CRUDs </td>
