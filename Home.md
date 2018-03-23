@@ -37,11 +37,11 @@ O projeto também tem o intuito de ajudar os jogadores a consultar suas duvidas 
 
 ### Geral
 
-O Objetivo do projeto é entregar um programa em português ao publico, que ajude os usuários a completar e administrar suas fichas com rapidez e clareza, o sistema também permitirá a pesquisa de elementos do jogo e da ficha de forma mais clara.
+O Objetivo do projeto é entregar uma ferramenta em português ao publico, que ajude os usuários a completar e administrar suas fichas com rapidez e clareza, o sistema também permitirá a pesquisa de elementos do jogo e da ficha de forma mais clara.
 
-### Especifico
+### Especificos
 
-Os objetivos especifico desse projeto são:
+Os objetivos especificos desse projeto são:
 
 * Desenvolver diagrama de caso de uso.
 * Desenvolver diagrama ER.
@@ -60,11 +60,12 @@ Abaixo é apresentado os requisitos funcionais do sistema.
 
 * [RF 01] Gerenciamento de usuários.
 * [RF 02] Gerenciamento de fichas de RPG.
-* [RF 03] Gerenciamento de usuários.
-* [RF 04] O usuário pode criar fichas de RPG.
-* [RF 05] O usuário pode editar suas fichas de RPG seguindo certas limitações (Regras do Jogo).
-* [RF 06] O usuário pode administrar suas fichas de RPG.
-* [RF 07] O usuário pode fazer consultas de magias e elementos da ficha independente das limitações.
+* [RF 03] O usuário pode criar fichas de RPG.
+* [RF 04] O usuário pode editar suas fichas de RPG seguindo certas limitações (Regras do Jogo).
+* [RF 05] O usuário pode administrar suas fichas de RPG.
+* [RF 06] O usuário pode fazer consultas de magias e elementos da ficha independente das limitações.
+* [RF 07] O usuário será logado por uma tela de autenticação.
+* [RF 08] O administrador será logado por uma tela de login diferente da tela do usuário.
 
 
 ### Não-Funcionais
@@ -74,7 +75,9 @@ Abaixo é apresentado os requisitos não-funcionais do sistema.
 * [RNF 01] Front-end desenvolvido em Bootstrap 3.
 * [RNF 02] Back-end desenvolvido em Laravel.
 * [RNF 03] Aplicativo desenvolvido em Android.
-* [RNF 04] Aplicativo terá API's de conversação.
+* [RNF 04] Aplicativo terá uma API de conversação.
+* [RNF 05] Será necessário o uso de internet.
+
 
 ### Cronograma
 
@@ -98,15 +101,15 @@ Abaixo é apresentado os requisitos não-funcionais do sistema.
 </tr> 
 <tr> 
 <td> Desenvolver Diagrama ER </td>
-<td> X </td> <td> X </td> <td> X </td> <td> </td> <td> </td><td> </td><td> </td><td> </td><td> </td><td> </td>
+<td> X </td> <td> X </td> <td> </td> <td> </td> <td> </td><td> </td><td> </td><td> </td><td> </td><td> </td>
 </tr>
 <tr> 
 <td> Desenvolver Diagrama de Caso de Uso </td>
-<td> X </td> <td> X </td> <td> X </td> <td> </td> <td> </td><td> </td><td> </td><td> </td><td> </td><td> </td>
+<td> X </td> <td> X </td> <td> </td> <td> </td> <td> </td><td> </td><td> </td><td> </td><td> </td><td> </td>
 </tr>
 <tr> 
 <td> Implementar do Banco de Dados </td>
-<td> </td><td> </td><td> X </td><td> X </td><td> X </td><td> </td><td> </td><td> </td><td> </td><td> </td>
+<td> </td><td> X </td><td> X </td><td> X </td><td> X </td><td> </td><td> </td><td> </td><td> </td><td> </td>
 </tr>
 <tr> 
 <td> Complementar o Banco de Dados </td>
@@ -114,7 +117,7 @@ Abaixo é apresentado os requisitos não-funcionais do sistema.
 </tr>
 <tr>
 <td> Desenvolvimento dos CRUDs </td>
-<td> </td><td> </td><td> X </td><td> X </td><td> X </td><td> </td><td> </td><td> </td><td> </td><td> </td>
+<td> </td><td> X </td><td> X </td><td> X </td><td> X </td><td> </td><td> </td><td> </td><td> </td><td> </td>
 </tr>
 <tr>
 <td> Desenvolvimento da Área Administrativa </td>
