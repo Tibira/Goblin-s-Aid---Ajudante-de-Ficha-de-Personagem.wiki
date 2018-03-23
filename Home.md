@@ -25,11 +25,11 @@ Os jogadores são responsáveis por interpretar os personagens que criaram, tamb
 
 ### Ficha de Personagem
 
-A ficha de personagem é onde contem todos os status, equipamentos, magias e características do personagem. Normalmente essa ficha é preenchida a lápis, e cada vez que o jogador for mudar algo de seu personagem, ele terá que apagar o conteúdo da ficha e reescrever com o status atualizado, após algumas jogatinas, muitas fichas se encontram em mau estado de conservação, com vários danos devido as inúmeras vezes que a borracha foi utilizada.
+A ficha de personagem é onde contem todos os status, equipamentos, magias e características do personagem. Normalmente essa ficha é feita de papel e preenchida a lápis, e cada vez que o jogador for mudar algo de seu personagem, ele terá que apagar o conteúdo da ficha e reescrever com o status atualizado, após algumas jogatinas, muitas fichas se encontram muito danificadas, com vários danos devido as inúmeras vezes que a borracha foi utilizada.
 
 ## Motivação
 
-A motivação para a criação desse projeto é criar um ajudante pessoal de ficha de personagem de RPG para auxiliar jogadores a construir, administrar e editar suas fichas mais rapidamente, sem perder tempo nem componentes importantes da jogatina, pois atualmente, perde-se muito tempo de jogo criando, administrando e editando as fichas.
+A motivação para a criação desse projeto é criar um ajudante pessoal de ficha de personagem de RPG é de auxiliar jogadores a construir, administrar e editar suas fichas mais rapidamente, sem perder tempo nem componentes importantes da jogatina.
 
 O projeto também tem o intuito de ajudar os jogadores a consultar suas duvidas com relação aos seus status e o funcionamento de magias com mais rapidez e clareza.
 
@@ -113,11 +113,11 @@ Abaixo é apresentado os requisitos não-funcionais do sistema.
 </tr>
 <tr> 
 <td> Complementar o Banco de Dados </td>
-<td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> X </td><td> X </td><td> X </td><td> X </td>
+<td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> X </td><td> X </td><td> X </td>
 </tr>
 <tr>
 <td> Desenvolvimento dos CRUDs </td>
-<td> </td><td> X </td><td> X </td><td> X </td><td> X </td><td> </td><td> </td><td> </td><td> </td><td> </td>
+<td> </td><td> </td><td> X </td><td> X </td><td> X </td><td> X </td><td> </td><td> </td><td> </td><td> </td>
 </tr>
 <tr>
 <td> Desenvolvimento da Área Administrativa </td>
