@@ -17,7 +17,7 @@ Normalmente os jogadores e o mestre se encontram presencialmente para jogar, ess
 
 ### Mestre
 
-O mestre é responsável por narrar o jogo, é ele quem vai colocar inimigos no caminho dos jogadores, montar armadilhas, narrar a paisagem, controlar os NPCs (Non Playable Charater), etc.
+O mestre é responsável por narrar o jogo, é ele quem vai colocar inimigos no caminho dos jogadores, montar armadilhas, descrever o ambiente, controlar os NPCs (Non Playable Charater), etc.
 
 ### Jogadores
 
@@ -25,11 +25,11 @@ Os jogadores são responsáveis por interpretar os personagens que criaram, tamb
 
 ### Ficha de Personagem
 
-A ficha de personagem é onde contem todos os status, equipamentos, magias e características do personagem. Normalmente essa ficha é feita de papel e preenchida a lápis, e cada vez que o jogador for mudar algo de seu personagem, ele terá que apagar o conteúdo da ficha e reescrever com o status atualizado, após algumas jogatinas, muitas fichas se encontram muito danificadas, com vários danos devido as inúmeras vezes que a borracha foi utilizada.
+A ficha de personagem é onde contem todos os status, equipamentos, magias e características do personagem. Normalmente essa ficha é feita de papel e preenchida a lápis, e cada vez que o jogador for mudar algo de seu personagem, ele terá que apagar o conteúdo da ficha e reescrever com o status atualizado, após algumas jogatinas, as fichas se encontram muito danificadas por conta das inúmeras vezes que a borracha foi utilizada.
 
 ## Motivação
 
-A motivação para a criação desse projeto é criar um ajudante pessoal de ficha de personagem de RPG é de auxiliar jogadores a construir, administrar e editar suas fichas mais rapidamente, sem perder tempo nem componentes importantes da jogatina.
+A motivação para a criação dessa ferramenta auxiliar os jogadores de RPG a construir, administrar e editar suas fichas mais rapidamente, sem perder tempo nem componentes importantes da jogatina.
 
 O projeto também tem o intuito de ajudar os jogadores a consultar suas duvidas com relação aos seus status e o funcionamento de magias com mais rapidez e clareza.
 
@@ -37,11 +37,11 @@ O projeto também tem o intuito de ajudar os jogadores a consultar suas duvidas 
 
 ### Geral
 
-O Objetivo do projeto é entregar uma ferramenta em português ao publico, que ajude os usuários a completar e administrar suas fichas com rapidez e clareza, o sistema também permitirá a pesquisa de elementos do jogo e da ficha de forma mais clara.
+O Objetivo do projeto é entregar ao publico uma ferramenta em português que ajude os usuários a completar e administrar suas fichas de RPG com rapidez e clareza. O sistema também permitirá a pesquisa de elementos do jogo e da ficha de forma mais clara.
 
-### Especificos
+### Específicos
 
-Os objetivos especificos desse projeto são:
+Os objetivos específicos desse projeto são:
 
 * Desenvolver diagrama de caso de uso.
 * Desenvolver diagrama ER.
@@ -58,14 +58,15 @@ Os objetivos especificos desse projeto são:
 
 Abaixo é apresentado os requisitos funcionais do sistema.
 
-* [RF 01] Gerenciamento de usuários.
-* [RF 02] Gerenciamento de fichas de RPG.
-* [RF 03] O usuário pode criar fichas de RPG.
-* [RF 04] O usuário pode editar suas fichas de RPG seguindo certas limitações (Regras do Jogo).
-* [RF 05] O usuário pode administrar suas fichas de RPG.
-* [RF 06] O usuário pode fazer consultas de magias e elementos da ficha independente das limitações.
-* [RF 07] O usuário será logado por uma tela de autenticação.
-* [RF 08] O administrador será logado por uma tela de login diferente da tela do usuário.
+* [RF 01] O administrador poderá gerenciar os usuários.
+* [RF 02] O administrador poderá gerenciar as fichas de RPG dos usuários.
+* [RF 03] O administrador poderá gerenciar as informações cadastradas no banco de dados.
+* [RF 04] O usuário poderá criar fichas de RPG seguindo certas limitações (Regras do Jogo).
+* [RF 05] O usuário poderá editar suas fichas de RPG.
+* [RF 06] O usuário poderá administrar suas fichas de RPG.
+* [RF 07] O usuário poderá fazer consultas de magias e elementos da ficha independente de suas limitações.
+* [RF 08] O usuário será logado por uma tela de autenticação.
+* [RF 09] O administrador será logado por uma tela de login diferente da tela do usuário.
 
 
 ### Não-Funcionais
@@ -113,7 +114,7 @@ Abaixo é apresentado os requisitos não-funcionais do sistema.
 </tr>
 <tr> 
 <td> Complementar o Banco de Dados </td>
-<td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> X </td><td> X </td><td> X </td>
+<td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> X </td><td> X </td>
 </tr>
 <tr>
 <td> Desenvolvimento dos CRUDs </td>
