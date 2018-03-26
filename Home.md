@@ -66,7 +66,7 @@ Os objetivos específicos desse projeto são:
 Abaixo é apresentado os requisitos funcionais do sistema.
 
 * [RF 01] O administrador poderá gerenciar os usuários
-* [RF 02] O administrador poderá gerenciar as fichas de RPG dos usuários
+* [RF 02] O administrador poderá ver/excluir as fichas de RPG dos usuários
 * [RF 03] O administrador poderá gerenciar as informações cadastradas no banco de dados
 * [RF 04] O usuário poderá criar fichas de RPG seguindo certas limitações (Regras do Jogo)
 * [RF 05] O usuário poderá editar suas fichas de RPG
