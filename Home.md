@@ -141,12 +141,12 @@ Abaixo é apresentado os requisitos não-funcionais do sistema.
 <tr>
 <td></td>
 <td> Estudar o Framework Laravel </td>
-<td> </td><td> </td><td> </td><td> X </td><td> X </td><td> X </td><td> X </td><td> X </td><td> </td><td> </td>
+<td> </td><td> </td><td> X </td><td> X </td><td> X </td><td> X </td><td> X </td><td> X </td><td> </td><td> </td>
 </tr>
 <tr>
 <td></td>
 <td> Desenvolver a Área Administrativa </td>
-<td> </td><td> </td><td> </td><td> X </td><td> X </td><td> X </td><td> X </td><td> </td><td> </td><td> </td>
+<td> </td><td> </td><td> X </td><td> X </td><td> X </td><td> X </td><td> X </td><td> </td><td> </td><td> </td>
 </tr>
 <tr>
 <td></td>
@@ -156,17 +156,17 @@ Abaixo é apresentado os requisitos não-funcionais do sistema.
 <tr>
 <td></td>
 <td> Estudar a linguagem Android </td>
-<td> </td> <td> </td> <td> </td> <td> </td> <td> X </td><td> X </td><td> X</td><td> X </td><td> </td><td> </td>
+<td> </td> <td> </td> <td> X </td><td> X </td><td> X </td><td> </td><td> X</td><td> X </td><td> X </td><td> </td>
 </tr>
 <tr>
 <td></td>
 <td> Estudar a API de conversação </td>
-<td> </td> <td> </td> <td> </td> <td> </td> <td> </td><td> </td><td> </td><td> X </td><td> X </td><td> X </td>
+<td> </td> <td> </td> <td> </td> <td> </td> <td> </td><td> </td><td> X </td><td> X </td><td> X </td><td> </td>
 </tr>
 <tr>
 <td></td>
 <td> Desenvolver o Aplicativo </td>
-<td> </td> <td> </td> <td> </td> <td> </td> <td> </td><td> X </td><td> X</td><td> X </td><td> X </td><td> X </td>
+<td> </td> <td> </td> <td> X </td><td> X </td><td> X </td><td> </td><td> </td><td> X </td><td> X </td><td> </td>
 </tr>
 <tr>
 <td></td>
