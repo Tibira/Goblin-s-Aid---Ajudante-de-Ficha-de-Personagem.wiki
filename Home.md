@@ -38,13 +38,9 @@ _____
 
 ## Motivação
 
-A motivação para a criação dessa ferramenta é auxiliar os jogadores de _RPG_ a construir, administrar e editar suas fichas mais rapidamente, sem perder tempo nem componentes importantes da jogatina.
-
-Como o _RPG_ de mesa usa, de uma forma geral, a imaginação e a memória dos jogadores e do mestre, alguns componentes serão perdidos se o tempo de pesquisa for muito grande. 
+A motivação para a criação dessa ferramenta é auxiliar os jogadores de _RPG_ a construir, administrar e editar suas fichas mais rapidamente, sem perder tempo nem componentes importantes da jogatina.Como o _RPG_ de mesa usa, de uma forma geral, a imaginação e a memória dos jogadores e do mestre, alguns componentes serão perdidos se o tempo de pesquisa for muito grande. 
 
 Em entrevista com jogadores experientes de _RPG_, chegou-se a conclusão que o tempo médio para a criação de uma ficha para um jogador experiente é de **uma hora** e normalmente os jogadores inexperientes pedem ajuda para montar suas fichas, esse processo pode demorar **uma hora e meia**, se o jogador inexperiente for preencher a ficha sozinho, isso pode levar **um dia**.
-
-O sistema também contará com o aplicativo tendo uma API de conversação com o objetivo de facilitar sua utilização e de ter a opção de disponibilidade do sistema em varias plataformas.
 
 ## Objetivos
 
