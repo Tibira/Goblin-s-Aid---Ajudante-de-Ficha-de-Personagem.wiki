@@ -2,8 +2,11 @@
 ______
 # Goblin's Aid - Ajudante de Ficha de RPG
 
-### Tibiriçá Oliveira dos Santos
+### Discente: Tibiriçá Oliveira dos Santos
+#### Email: tibirasantos3b@gmail.com
 #### Orientador: Prof. Esp. Dartagnan Dias de Farias.
+
+
 
 ### Resumo
 
@@ -35,13 +38,19 @@ _____
 
 ## Motivação
 
-A motivação para a criação dessa ferramenta é auxiliar os jogadores de _RPG_ a construir, administrar e editar suas fichas mais rapidamente, sem perder tempo nem componentes importantes da jogatina. O sistema também contará com o aplicativo tendo uma API de conversação com o objetivo de facilitar sua utilização e de ter a opção de disponibilidade do sistema em varias plataformas.
+A motivação para a criação dessa ferramenta é auxiliar os jogadores de _RPG_ a construir, administrar e editar suas fichas mais rapidamente, sem perder tempo nem componentes importantes da jogatina.
+
+Como o _RPG_ de mesa usa, de uma forma geral, a imaginação e a memória dos jogadores e do mestre, alguns componentes serão perdidos se o tempo de pesquisa for muito grande. 
+
+Em entrevista com jogadores experientes de _RPG_, chegou-se a conclusão que o tempo médio para a criação de uma ficha para um jogador experiente é de **uma hora** e normalmente os jogadores inexperientes pedem ajuda para montar suas fichas, esse processo pode demorar **uma hora e meia**, se o jogador inexperiente for preencher a ficha sozinho, isso pode levar **um dia**.
+
+O sistema também contará com o aplicativo tendo uma API de conversação com o objetivo de facilitar sua utilização e de ter a opção de disponibilidade do sistema em varias plataformas.
 
 ## Objetivos
 
 ### Geral
 
-O Objetivo é entregar ao publico uma ferramenta em português que ajude os usuários a completar e administrar suas fichas de _RPG_ com rapidez e clareza. O sistema também permitirá a pesquisa de elementos do jogo e da ficha de forma mais clara.
+O Objetivo é entregar ao publico uma ferramenta em português que ajude os usuários a completar e administrar suas fichas de _RPG_ com rapidez e clareza. O sistema também permitirá a pesquisa de elementos do jogo e da ficha de forma mais clara e que o usuário possa acessar do _Smartphone_ as mesmas informações do sistema web.
 
 ### Específicos
 
@@ -110,7 +119,7 @@ Abaixo é apresentado os requisitos não-funcionais do sistema.
 </tr>
 <tr>
 <td> :thumbsup:  </td>
-<td> Levantar de Pré-Requisitos </td>
+<td> Levantar Requisitos </td>
 <td> X </td> <td> </td> <td> </td> <td> </td> <td> </td><td> </td><td> </td><td> </td><td> </td><td> </td>
 </tr> 
 <tr>
@@ -126,17 +135,12 @@ Abaixo é apresentado os requisitos não-funcionais do sistema.
 <tr> 
 <td></td>
 <td> Implementar do Banco de Dados </td>
-<td> </td><td> X </td><td> X </td><td> X </td><td> X </td><td> </td><td> </td><td> </td><td> </td><td> </td>
-</tr>
-<tr>
-<td></td> 
-<td> Complementar o Banco de Dados </td>
-<td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> X </td><td> X </td>
+<td> </td><td> X </td><td> X </td><td> X </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td>
 </tr>
 <tr>
 <td></td>
 <td> Desenvolver os CRUDs </td>
-<td> </td><td> </td><td> X </td><td> X </td><td> X </td><td> X </td><td> </td><td> </td><td> </td><td> </td>
+<td> </td><td> </td><td> X </td><td> X </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td>
 </tr>
 <tr>
 <td></td>
@@ -146,7 +150,7 @@ Abaixo é apresentado os requisitos não-funcionais do sistema.
 <tr>
 <td></td>
 <td> Desenvolver a Área Administrativa </td>
-<td> </td><td> </td><td> X </td><td> X </td><td> X </td><td> X </td><td> X </td><td> </td><td> </td><td> </td>
+<td> </td><td> </td><td> </td><td> </td><td> X </td><td> X </td><td> X </td><td> </td><td> </td><td> </td>
 </tr>
 <tr>
 <td></td>
@@ -155,18 +159,22 @@ Abaixo é apresentado os requisitos não-funcionais do sistema.
 </tr>
 <tr>
 <td></td>
-<td> Estudar a linguagem Android </td>
+<td> Estudar a linguagem Java para Android </td>
 <td> </td> <td> </td> <td> X </td><td> X </td><td> X </td><td> </td><td> X</td><td> X </td><td> X </td><td> </td>
 </tr>
 <tr>
 <td></td>
 <td> Estudar a API de conversação </td>
-<td> </td> <td> </td> <td> </td> <td> </td> <td> </td><td> </td><td> X </td><td> X </td><td> X </td><td> </td>
+<td> </td> <td> </td> <td> </td> <td> </td> <td> </td><td> </td><td> </td><td> X </td><td> X </td><td> X </td>
 </tr>
 <tr>
 <td></td>
-<td> Desenvolver o Aplicativo </td>
-<td> </td> <td> </td> <td> X </td><td> X </td><td> X </td><td> </td><td> </td><td> X </td><td> X </td><td> </td>
+<td> Fazer comunicação App/Web </td>
+<td> </td> <td> </td> <td> X </td><td> X </td><td> X </td><td> </td><td> </td><td> </td><td> </td><td> </td>
+</tr>
+<td></td>
+<td> Implementar Aplicativo </td>
+<td> </td> <td> </td> <td> </td><td> </td><td> </td><td> </td><td> </td><td> X </td><td> X </td><td> X </td>
 </tr>
 <tr>
 <td></td>
@@ -175,8 +183,8 @@ Abaixo é apresentado os requisitos não-funcionais do sistema.
 </tr>
 <tr>
 <td></td>
-<td> Hospedagem do Sistema </td>
-<td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> X </td><td> X </td><td> X </td>
+<td> Hospedar Sistema </td>
+<td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> X </td><td> X </td>
 </tr>
 
 </table>
