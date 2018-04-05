@@ -95,17 +95,6 @@ Abaixo é apresentado os requisitos não-funcionais do sistema.
 * [RNF 05] O sistema precisará de internet para comunicação com banco de dados
 * [RNF 06] Terá o suporte para vinte conexões simultâneas
 
-### Diagrama ER
-
-<p align="center">
-<img src="https://user-images.githubusercontent.com/28794961/38278977-adb03298-3774-11e8-9749-4d74fd35312b.png" width="850" height="650"/>
-  </p>
-
-### Diagrama de Caso de Uso
-<p align="center">
-<img src="https://user-images.githubusercontent.com/28794961/38279211-96512fca-3775-11e8-9f9c-b8d861264a0a.png" width="850" height="650"/>
-
-  </p>
 
 ### Cronograma
 
@@ -130,12 +119,12 @@ Abaixo é apresentado os requisitos não-funcionais do sistema.
 <td> X </td> <td> </td> <td> </td> <td> </td> <td> </td><td> </td><td> </td><td> </td><td> </td><td> </td>
 </tr> 
 <tr>
-<td>:ok_hand:</td> 
+<td></td> 
 <td> Desenvolver Diagrama ER </td>
 <td> X </td> <td> X </td> <td> </td> <td> </td> <td> </td><td> </td><td> </td><td> </td><td> </td><td> </td>
 </tr>
 <tr>
-<td>:ok_hand:</td> 
+<td></td> 
 <td> Desenvolver Diagrama de Caso de Uso </td>
 <td> X </td> <td> X </td> <td> </td> <td> </td> <td> </td><td> </td><td> </td><td> </td><td> </td><td> </td>
 </tr>
@@ -147,12 +136,12 @@ Abaixo é apresentado os requisitos não-funcionais do sistema.
 <tr>
 <td></td>
 <td> Desenvolver os CRUDs </td>
-<td> </td><td> </td><td> X </td><td> X </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td>
+<td> </td><td> X </td><td> X </td><td> X </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td>
 </tr>
 <tr>
 <td></td>
 <td> Estudar o Framework Laravel </td>
-<td> </td><td> </td><td> X </td><td> X </td><td> X </td><td> X </td><td> X </td><td> X </td><td> </td><td> </td>
+<td> </td><td> X </td><td> X </td><td> X </td><td> X </td><td> X </td><td> X </td><td> X </td><td> </td><td> </td>
 </tr>
 <tr>
 <td></td>
@@ -199,8 +188,6 @@ Abaixo é apresentado os requisitos não-funcionais do sistema.
 **Legenda**
 
 :thumbsup: - Etapa concluída
-
-:ok_hand: - Etapa Avançada
 
 :warning: - Etapa em atraso
 
