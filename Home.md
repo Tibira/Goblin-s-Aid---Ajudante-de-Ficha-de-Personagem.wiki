@@ -16,7 +16,7 @@ Inicialmente o projeto será criado para suprir os requisitos da ficha do sistem
 
 # Introdução
 
-## Role Playing Game
+## _Role Playing Game_
 
 O _Role Playing Game (RPG)_ é um jogo onde cada jogador assume o papel de um personagem, não existe limites para o número de jogadores, entretanto só poderá haver um mestre.
 
@@ -32,7 +32,7 @@ Os jogadores são responsáveis por interpretar os personagens que criaram, tamb
 
 ### Ficha de Personagem
 
-A ficha de personagem é onde contem todos os status, equipamentos, magias e características do personagem. Normalmente essa ficha é feita de papel e preenchida a lápis, e cada vez que o jogador for mudar algo de seu personagem, ele terá que apagar o conteúdo da ficha e reescrever com o status atualizado, após algumas jogatinas, as fichas se encontram muito danificadas por conta das inúmeras vezes que a borracha foi utilizada.
+A ficha de personagem é onde contém todos os status, equipamentos, magias e características do personagem. Normalmente essa ficha é feita de papel e preenchida a lápis, e cada vez que o jogador for mudar algo de seu personagem, ele terá que apagar o conteúdo da ficha e reescrever com o status atualizado, após algumas jogatinas, as fichas se encontram muito danificadas por conta das inúmeras vezes que a borracha foi utilizada.
 
 _____
 
@@ -46,7 +46,7 @@ Em entrevista com jogadores experientes de _RPG_, chegou-se a conclusão que o t
 
 ### Geral
 
-O Objetivo é entregar ao publico uma ferramenta em português que ajude os usuários a completar e administrar suas fichas de _RPG_ com rapidez e clareza. O sistema também permitirá a pesquisa de elementos do jogo e da ficha de forma mais clara e que o usuário possa acessar do _Smartphone_ as mesmas informações do sistema web.
+O objetivo geral é entregar ao público uma ferramenta em português que ajude os usuários a completar e administrar suas fichas de _RPG_ com rapidez e clareza. O sistema também permitirá a pesquisa de elementos do jogo e da ficha de forma mais clara e que o usuário possa acessar do _Smartphone_ as mesmas informações do sistema web.
 
 ### Específicos
 
