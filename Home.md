@@ -93,6 +93,17 @@ Abaixo é apresentado os requisitos não-funcionais do sistema.
 * [RNF 05] O sistema precisará de internet para comunicação com banco de dados
 * [RNF 06] Terá o suporte para vinte conexões simultâneas
 
+### Diagrama ER
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/28794961/38278977-adb03298-3774-11e8-9749-4d74fd35312b.png" width="850" height="650"/>
+  </p>
+
+### Diagrama de Caso de Uso
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/28794961/38499953-71e9e55a-3bdf-11e8-9d29-a51f39ef68aa.png" width="500" height="650"/>
+  </p>
 
 ### Cronograma
 
@@ -112,17 +123,17 @@ Abaixo é apresentado os requisitos não-funcionais do sistema.
 <td> DEZ </td>
 </tr>
 <tr>
-<td> :thumbsup:  </td>
+<td> :thumbsup: </td>
 <td> Levantar Requisitos </td>
 <td> X </td> <td> </td> <td> </td> <td> </td> <td> </td><td> </td><td> </td><td> </td><td> </td><td> </td>
 </tr> 
 <tr>
-<td></td> 
+<td> :thumbsup: </td> 
 <td> Desenvolver Diagrama ER </td>
 <td> X </td> <td> X </td> <td> </td> <td> </td> <td> </td><td> </td><td> </td><td> </td><td> </td><td> </td>
 </tr>
 <tr>
-<td></td> 
+<td> :thumbsup: </td> 
 <td> Desenvolver Diagrama de Caso de Uso </td>
 <td> X </td> <td> X </td> <td> </td> <td> </td> <td> </td><td> </td><td> </td><td> </td><td> </td><td> </td>
 </tr>
