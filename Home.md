@@ -96,13 +96,13 @@ Abaixo é apresentado os requisitos não-funcionais do sistema.
 ### Diagrama ER
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/28794961/38278977-adb03298-3774-11e8-9749-4d74fd35312b.png" width="850" height="650"/>
+<img src="https://user-images.githubusercontent.com/28794961/38278977-adb03298-3774-11e8-9749-4d74fd35312b.png" width="800" height="650"/>
   </p>
 
 ### Diagrama de Caso de Uso
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/28794961/38499953-71e9e55a-3bdf-11e8-9d29-a51f39ef68aa.png" width="500" height="650"/>
+<img src="https://user-images.githubusercontent.com/28794961/38503796-5d2fbc98-3be9-11e8-8f0a-f40597b63798.png" width="500" height="650"/>
   </p>
 
 ### Cronograma
