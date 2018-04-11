@@ -51,6 +51,7 @@ O objetivo geral é entregar ao público uma ferramenta em português que ajude 
 Os objetivos específicos desse projeto são:
 
 * Desenvolver diagrama de caso de uso
+
 * Desenvolver diagrama ER
 * Implementar banco de dados
 * Estudar o Framework _Laravel_
@@ -69,6 +70,7 @@ Os objetivos específicos desse projeto são:
 Abaixo é apresentado os requisitos funcionais do sistema.
 
 * [RF 01] O administrador poderá gerenciar os usuários
+
 * [RF 02] O administrador poderá apenas ver as fichas de RPG dos usuários
 * [RF 03] O administrador poderá gerenciar as informações cadastradas no banco de dados
 * [RF 04] O usuário poderá criar fichas de RPG seguindo certas limitações (Regras do Jogo)
@@ -87,6 +89,7 @@ Abaixo é apresentado os requisitos funcionais do sistema.
 Abaixo é apresentado os requisitos não-funcionais do sistema.
 
 * [RNF 01] Front-end desenvolvido em Bootstrap 3
+
 * [RNF 02] Back-end desenvolvido em Laravel
 * [RNF 03] Aplicativo desenvolvido em Android
 * [RNF 04] Aplicativo terá uma API de conversação
