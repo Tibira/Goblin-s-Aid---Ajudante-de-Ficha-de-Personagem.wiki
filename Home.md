@@ -99,7 +99,7 @@ Abaixo é apresentado os requisitos não-funcionais do sistema.
 ### Diagrama ER
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/28794961/38278977-adb03298-3774-11e8-9749-4d74fd35312b.png" width="800" height="650"/>
+<img src="https://user-images.githubusercontent.com/28794961/39052604-f99980f4-4482-11e8-851d-eab9d415be87.png" width="800" height="800"/>
   </p>
 
 ### Diagrama de Caso de Uso
