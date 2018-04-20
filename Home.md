@@ -142,8 +142,13 @@ Abaixo é apresentado os requisitos não-funcionais do sistema.
 </tr>
 <tr> 
 <td></td>
-<td> Implementar do Banco de Dados </td>
+<td> Implementar do Banco de Dados Parte 1 </td>
 <td> </td><td> X </td><td> X </td><td> X </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td>
+</tr>
+<tr> 
+<td></td>
+<td> Implementar do Banco de Dados Parte 2 </td>
+<td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> X </td><td> X </td><td> X </td><td> </td>
 </tr>
 <tr>
 <td></td>
