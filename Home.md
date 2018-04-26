@@ -115,7 +115,7 @@ As tecnologias que utilizarei no sistema serão:
 ### Diagrama de Caso de Uso
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/28794961/39279284-6ffb1718-48ce-11e8-8bdb-282631236cc4.png" width="500" height="650"/>
+<img src="https://user-images.githubusercontent.com/28794961/39304772-35ebde50-4931-11e8-89ac-35d25459e97e.png" width="500" height="650"/>
   </p>
 
 ### Cronograma
