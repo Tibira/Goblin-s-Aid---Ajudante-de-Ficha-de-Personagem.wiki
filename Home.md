@@ -88,13 +88,23 @@ Abaixo é apresentado os requisitos funcionais do sistema.
 
 Abaixo é apresentado os requisitos não-funcionais do sistema.
 
-* [RNF 01] Front-end desenvolvido em Bootstrap 3
+* [RNF 01] Front-end desenvolvido em Bootstrap
 
 * [RNF 02] Back-end desenvolvido em Laravel
 * [RNF 03] Aplicativo desenvolvido em Android
 * [RNF 04] Aplicativo terá uma API de conversação
 * [RNF 05] O sistema precisará de internet para comunicação com banco de dados
 * [RNF 06] Terá o suporte para vinte conexões simultâneas
+
+### Tecnologias Utilizadas
+As tecnologias que utilizarei no sistema serão:
+* [Bootstrap](https://getbootstrap.com/) - Front-end da aplicação web
+
+* [Laravel](https://laravel.com/) - Back-end da aplicação web
+
+* [Android Studios](https://developer.android.com/studio/?hl=pt-br) - Desenvolvimento do aplicativo
+
+* [IBM Watson](https://www.ibm.com/watson/br-pt/) - API de conversação
 
 ### Diagrama ER
 
@@ -105,7 +115,7 @@ Abaixo é apresentado os requisitos não-funcionais do sistema.
 ### Diagrama de Caso de Uso
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/28794961/38503796-5d2fbc98-3be9-11e8-8f0a-f40597b63798.png" width="500" height="650"/>
+<img src="https://user-images.githubusercontent.com/28794961/39279284-6ffb1718-48ce-11e8-8bdb-282631236cc4.png" width="500" height="650"/>
   </p>
 
 ### Cronograma
@@ -148,7 +158,7 @@ Abaixo é apresentado os requisitos não-funcionais do sistema.
 <tr> 
 <td></td>
 <td> Implementar do Banco de Dados Parte 2 </td>
-<td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> X </td><td> X </td><td> X </td><td> </td>
+<td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> X </td><td> X </td><td> X </td>
 </tr>
 <tr>
 <td></td>
