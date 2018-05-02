@@ -78,7 +78,7 @@ Abaixo é apresentado os requisitos funcionais do sistema.
 * [RF 06] O usuário poderá administrar suas fichas de RPG
 * [RF 07] O usuário poderá fazer consultas de magias e elementos da ficha independente de suas limitações
 * [RF 08] O usuário será logado por uma tela de autenticação
-* [RF 09] O administrador será logado por uma tela de login diferente da tela do usuário
+* [RF 09] O administrador será logado por uma tela de autenticação diferente da tela do usuário
 * [RF 10] O usuário do aplicativo terá uma área de pesquisa por voz ou por texto
 * [RF 11] O usuário web terá uma barra de pesquisa para a procura de informações
 * [RF 12] O administrador poderá adicionar novas informações ao banco de dados
