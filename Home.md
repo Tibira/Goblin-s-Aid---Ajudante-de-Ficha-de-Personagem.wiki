@@ -163,7 +163,7 @@ As tecnologias que utilizarei no sistema serão:
 <tr>
 <td></td>
 <td> Desenvolver os CRUDs </td>
-<td> </td><td> X </td><td> X </td><td> X </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td>
+<td> </td><td> X </td><td> X </td><td> X </td><td> X </td><td> </td><td> </td><td> </td><td> </td><td> </td>
 </tr>
 <tr>
 <td></td>
