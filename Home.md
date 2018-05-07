@@ -111,10 +111,7 @@ As tecnologias que utilizarei no sistema serão:
 Assim apresenta-se o diagrama ER do projeto
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/28794961/39677509-5601765e-5152-11e8-9193-b29384c07843.png" width="800" height="1000"/>
-  </p>
-<p align="center">
-<img src="https://user-images.githubusercontent.com/28794961/39677324-5a11da48-514f-11e8-9912-68a857cc80ab.png" width="600" height="700"/>
+<img src="https://user-images.githubusercontent.com/28794961/39704787-d5818b86-51e2-11e8-9e91-c89f56504608.png" width="1000" height="1000"/>
   </p>
 
 ### Diagrama de Caso de Uso
@@ -159,13 +156,8 @@ Assim apresenta-se o diagrama de Caso de Uso do projeto
 </tr>
 <tr> 
 <td></td>
-<td> Implementar do Banco de Dados Parte 1 </td>
-<td> </td><td> X </td><td> X </td><td> X </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td>
-</tr>
-<tr> 
-<td></td>
-<td> Implementar do Banco de Dados Parte 2 </td>
-<td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> X </td><td> X </td><td> X </td>
+<td> Implementar do Banco de Dados </td>
+<td> </td><td> X </td><td> X </td><td> X </td><td> </td><td> </td><td> </td><td> X </td><td> X </td><td> </td>
 </tr>
 <tr>
 <td></td>
@@ -179,13 +171,8 @@ Assim apresenta-se o diagrama de Caso de Uso do projeto
 </tr>
 <tr>
 <td></td>
-<td> Desenvolver a Área Administrativa </td>
-<td> </td><td> </td><td> </td><td> </td><td> X </td><td> X </td><td> X </td><td> </td><td> </td><td> </td>
-</tr>
-<tr>
-<td></td>
 <td> Desenvolver a Área Do Usuário </td>
-<td> </td><td> </td><td> </td><td> </td><td> </td><td> X </td><td> X </td><td> X </td><td> X </td><td> X </td>
+<td> </td><td> </td><td> </td><td> </td><td> </td><td> X </td><td> X </td><td> X </td><td> X </td><td> </td>
 </tr>
 <tr>
 <td></td>
@@ -195,7 +182,7 @@ Assim apresenta-se o diagrama de Caso de Uso do projeto
 <tr>
 <td></td>
 <td> Estudar a API de conversação </td>
-<td> </td> <td> </td> <td> </td> <td> </td> <td> </td><td> </td><td> </td><td> X </td><td> X </td><td> X </td>
+<td> </td> <td> </td> <td> </td> <td> </td> <td> </td><td> </td><td> </td><td> X </td><td> X </td><td> </td>
 </tr>
 <tr>
 <td></td>
@@ -204,7 +191,7 @@ Assim apresenta-se o diagrama de Caso de Uso do projeto
 </tr>
 <td></td>
 <td> Implementar Aplicativo </td>
-<td> </td> <td> </td> <td> </td><td> </td><td> </td><td> </td><td> </td><td> X </td><td> X </td><td> X </td>
+<td> </td> <td> </td> <td> </td><td> </td><td> </td><td> </td><td> </td><td> X </td><td> X </td><td> </td>
 </tr>
 <tr>
 <td></td>
@@ -214,7 +201,7 @@ Assim apresenta-se o diagrama de Caso de Uso do projeto
 <tr>
 <td></td>
 <td> Hospedar Sistema </td>
-<td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> X </td><td> X </td>
+<td> </td><td> </td><td> </td><td> X </td><td> X </td><td> </td><td> </td><td> </td><td> </td><td> </td>
 </tr>
 
 </table>
