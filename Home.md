@@ -111,7 +111,7 @@ As tecnologias que utilizarei no sistema serão:
 Assim apresenta-se o diagrama ER do projeto
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/28794961/39704787-d5818b86-51e2-11e8-9e91-c89f56504608.png" width="1000" height="900"/>
+<img src="https://user-images.githubusercontent.com/28794961/39812425-0e7b1476-5363-11e8-9a42-8b90d86fc13e.png" width="1000" height="900"/>
   </p>
 
 ### Diagrama de Caso de Uso
