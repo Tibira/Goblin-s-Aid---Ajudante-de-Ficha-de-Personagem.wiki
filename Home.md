@@ -96,9 +96,9 @@ Abaixo é apresentado os requisitos não-funcionais do sistema.
 * [RNF 05] O sistema precisará de internet para comunicação com banco de dados
 * [RNF 06] Terá o suporte para vinte conexões simultâneas
 
-### Tecnologias Utilizadas
+## Tecnologias Utilizadas
 As tecnologias que utilizarei no sistema serão:
-* [Bootstrap](https://getbootstrap.com/) - Front-end da aplicação web
+* [MySQL](https://www.mysql.com/) - Banco de dados da aplicação
 
 * [Laravel](https://laravel.com/) - Back-end da aplicação web
 
@@ -106,7 +106,17 @@ As tecnologias que utilizarei no sistema serão:
 
 * [IBM Watson](https://www.ibm.com/watson/br-pt/) - API de conversação
 
-### Diagrama ER
+### Linguagens de programação
+Segue as linguagens de programação utilizadas para a realização desse projeto
+
+<p>
+<img src="https://user-images.githubusercontent.com/28794961/39816779-9cb47606-5372-11e8-88c9-0aec50d318a5.png"   width="100" height="75"/> 
+
+<img src="https://user-images.githubusercontent.com/28794961/39816853-df4ed7fe-5372-11e8-9f1d-82d01c0d151e.png"   width="100" height="75"/> 
+<img src="https://user-images.githubusercontent.com/28794961/39817228-f0ce7c4a-5373-11e8-8d90-338e06383cd8.jpg"   width="100" height="75"/> 
+<img src="https://user-images.githubusercontent.com/28794961/39816914-0d970488-5373-11e8-8a5d-fa9d0a3a22c1.png"   width="100" height="75"/> 
+  </p>
+## Diagrama ER
 
 Assim apresenta-se o diagrama ER do projeto
 
@@ -114,7 +124,7 @@ Assim apresenta-se o diagrama ER do projeto
 <img src="https://user-images.githubusercontent.com/28794961/39812425-0e7b1476-5363-11e8-9a42-8b90d86fc13e.png" width="1000" height="900"/>
   </p>
 
-### Diagrama de Caso de Uso
+## Diagrama de Caso de Uso
 
 Assim apresenta-se o diagrama de Caso de Uso do projeto
 
@@ -122,7 +132,7 @@ Assim apresenta-se o diagrama de Caso de Uso do projeto
 <img src="https://user-images.githubusercontent.com/28794961/39552918-b8fe9570-4e41-11e8-8239-b0269dfab68b.png" width="500" height="650"/>
   </p>
 
-### Cronograma
+## Cronograma
 
 <table>
 <tr>
