@@ -116,12 +116,13 @@ Segue as linguagens de programação utilizadas para a realização desse projet
 <img src="https://user-images.githubusercontent.com/28794961/39817228-f0ce7c4a-5373-11e8-8d90-338e06383cd8.jpg"   width="100" height="75"/> 
 <img src="https://user-images.githubusercontent.com/28794961/39816914-0d970488-5373-11e8-8a5d-fa9d0a3a22c1.png"   width="100" height="75"/> 
   </p>
+
 ## Diagrama ER
 
 Assim apresenta-se o diagrama ER do projeto
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/28794961/39812425-0e7b1476-5363-11e8-9a42-8b90d86fc13e.png" width="1000" height="900"/>
+<img src="https://user-images.githubusercontent.com/28794961/39844549-fb129332-53c6-11e8-9fcd-f47ace4d70ef.png" width="1000" height="900"/>
   </p>
 
 ## Diagrama de Caso de Uso
@@ -129,7 +130,7 @@ Assim apresenta-se o diagrama ER do projeto
 Assim apresenta-se o diagrama de Caso de Uso do projeto
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/28794961/39552918-b8fe9570-4e41-11e8-8239-b0269dfab68b.png" width="500" height="650"/>
+<img src="https://user-images.githubusercontent.com/28794961/39844472-9e9ab774-53c6-11e8-99fb-5cf1cd42e4dc.png" width="500" height="650"/>
   </p>
 
 ## Cronograma
