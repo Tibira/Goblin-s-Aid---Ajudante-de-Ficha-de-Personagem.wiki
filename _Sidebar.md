@@ -1,1 +1,1 @@
-Considerações da banca
+## Goblin's Aid
