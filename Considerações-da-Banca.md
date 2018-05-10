@@ -1,11 +1,5 @@
 ### Prof. Dr. Paulo Luzzardi
 
-* Okay, ideia muito interessante.
-
-* Documentos muitos trabalhosos.
-
-* Ideia interessante de help (ajuda aos usuários).
-
 * Quais critérios para o administrador excluir as fichas dos usuários? Tempo de não-uso? Tem autorização do usuário.
 
 ### Prof. Dr. Edécio Iepsen
