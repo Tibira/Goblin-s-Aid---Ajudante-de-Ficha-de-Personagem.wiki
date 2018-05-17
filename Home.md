@@ -122,7 +122,7 @@ Segue as linguagens de programação utilizadas para a realização desse projet
 Assim apresenta-se o diagrama ER do projeto
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/28794961/40114169-46d80908-58e2-11e8-9d28-106c750cd335.png" width="1000" height="900"/>
+<img src="https://user-images.githubusercontent.com/28794961/40173990-08713108-59aa-11e8-8222-d422ac3af3c8.png" width="1000" height="900"/>
   </p>
 
 ## Diagrama de Caso de Uso
