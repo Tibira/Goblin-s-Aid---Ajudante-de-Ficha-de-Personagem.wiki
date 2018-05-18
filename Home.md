@@ -110,11 +110,10 @@ As tecnologias que utilizarei no sistema serão:
 Segue as linguagens de programação utilizadas para a realização desse projeto
 
 <p>
+<img src="https://user-images.githubusercontent.com/28794961/39816853-df4ed7fe-5372-11e8-9f1d-82d01c0d151e.png"   width="120" height="75"/> 
 <img src="https://user-images.githubusercontent.com/28794961/39816779-9cb47606-5372-11e8-88c9-0aec50d318a5.png"   width="100" height="75"/> 
-
-<img src="https://user-images.githubusercontent.com/28794961/39816853-df4ed7fe-5372-11e8-9f1d-82d01c0d151e.png"   width="100" height="75"/> 
 <img src="https://user-images.githubusercontent.com/28794961/39817228-f0ce7c4a-5373-11e8-8d90-338e06383cd8.jpg"   width="100" height="75"/> 
-<img src="https://user-images.githubusercontent.com/28794961/39816914-0d970488-5373-11e8-8a5d-fa9d0a3a22c1.png"   width="100" height="75"/> 
+<img src="https://user-images.githubusercontent.com/28794961/39816914-0d970488-5373-11e8-8a5d-fa9d0a3a22c1.png"   width="90" height="75"/> 
   </p>
 
 ## Diagrama ER
