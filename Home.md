@@ -107,7 +107,7 @@ As tecnologias que utilizarei no sistema serão:
 * [IBM Watson](https://www.ibm.com/watson/br-pt/) - API de conversação
 
 ### Linguagens de programação
-Segue as linguagens de programação utilizadas para a realização desse projeto
+Segue as linguagens de programação utilizadas para a realização desse projeto.
 
 <p>
 <img src="https://user-images.githubusercontent.com/28794961/39816853-df4ed7fe-5372-11e8-9f1d-82d01c0d151e.png"   width="120" height="75"/> 
@@ -118,7 +118,7 @@ Segue as linguagens de programação utilizadas para a realização desse projet
 
 ## Diagrama ER
 
-Assim apresenta-se o diagrama ER do projeto
+Assim apresenta-se o diagrama ER do projeto.
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/28794961/40239970-e1b8c6f4-5a8d-11e8-8604-56a52f7fe1aa.png" width="1000" height="900"/>
@@ -126,7 +126,7 @@ Assim apresenta-se o diagrama ER do projeto
 
 ## Diagrama de Caso de Uso
 
-Assim apresenta-se o diagrama de Caso de Uso do projeto
+Assim apresenta-se o diagrama de Caso de Uso do projeto.
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/28794961/40239943-cdaa8e4a-5a8d-11e8-8fc5-8ac8581c4aee.png" width="500" height="650"/>
