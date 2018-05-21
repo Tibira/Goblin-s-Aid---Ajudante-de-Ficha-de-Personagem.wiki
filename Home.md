@@ -165,17 +165,17 @@ Assim apresenta-se o diagrama de Caso de Uso do projeto.
 <td> X </td> <td> X </td> <td> </td> <td> </td> <td> </td><td> </td><td> </td><td> </td><td> </td><td> </td>
 </tr>
 <tr> 
-<td></td>
+<td>:computer:</td>
 <td> Implementar do Banco de Dados </td>
 <td> </td><td> X </td><td> X </td><td> X </td><td> </td><td> </td><td> </td><td> X </td><td> X </td><td> </td>
 </tr>
 <tr>
-<td></td>
+<td>:computer:</td>
 <td> Desenvolver os CRUDs </td>
 <td> </td><td> X </td><td> X </td><td> X </td><td> X </td><td> </td><td> </td><td> </td><td> </td><td> </td>
 </tr>
 <tr>
-<td></td>
+<td>:computer:</td>
 <td> Estudar o Framework Laravel </td>
 <td> </td><td> X </td><td> X </td><td> X </td><td> X </td><td> X </td><td> X </td><td> X </td><td> </td><td> </td>
 </tr>
@@ -185,7 +185,7 @@ Assim apresenta-se o diagrama de Caso de Uso do projeto.
 <td> </td><td> </td><td> </td><td> </td><td> </td><td> X </td><td> X </td><td> X </td><td> X </td><td> </td>
 </tr>
 <tr>
-<td></td>
+<td>:computer:</td>
 <td> Estudar a linguagem Java para Android </td>
 <td> </td> <td> </td> <td> X </td><td> X </td><td> X </td><td> </td><td> X</td><td> X </td><td> X </td><td> </td>
 </tr>
@@ -195,7 +195,7 @@ Assim apresenta-se o diagrama de Caso de Uso do projeto.
 <td> </td> <td> </td> <td> </td> <td> </td> <td> </td><td> </td><td> </td><td> X </td><td> X </td><td> </td>
 </tr>
 <tr>
-<td></td>
+<td>:computer:</td>
 <td> Fazer comunicação App/Web </td>
 <td> </td> <td> </td> <td> X </td><td> X </td><td> X </td><td> </td><td> </td><td> </td><td> </td><td> </td>
 </tr>
@@ -209,7 +209,7 @@ Assim apresenta-se o diagrama de Caso de Uso do projeto.
 <td> </td><td> </td><td> </td><td> </td><td> X </td><td> X </td><td> X </td><td> X </td><td> X </td><td> X </td>
 </tr>
 <tr>
-<td></td>
+<td>:computer:</td>
 <td> Hospedar Sistema </td>
 <td> </td><td> </td><td> </td><td> X </td><td> X </td><td> </td><td> </td><td> </td><td> </td><td> </td>
 </tr>
@@ -222,4 +222,6 @@ Assim apresenta-se o diagrama de Caso de Uso do projeto.
 
 :warning: - Etapa em atraso
 
-X - Tempo estimado para realizar a atividade.
+X - Tempo estimado para realizar a atividade
+
+:computer: - Em desenvolvimento
