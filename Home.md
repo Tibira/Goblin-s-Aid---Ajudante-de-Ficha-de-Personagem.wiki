@@ -195,7 +195,7 @@ Assim apresenta-se o diagrama de Caso de Uso do projeto.
 <td> </td> <td> </td> <td> </td> <td> </td> <td> </td><td> </td><td> </td><td> X </td><td> X </td><td> </td>
 </tr>
 <tr>
-<td>:computer:</td>
+<td>:warning:</td>
 <td> Fazer comunicação App/Web </td>
 <td> </td> <td> </td> <td> X </td><td> X </td><td> X </td><td> </td><td> </td><td> </td><td> </td><td> </td>
 </tr>
