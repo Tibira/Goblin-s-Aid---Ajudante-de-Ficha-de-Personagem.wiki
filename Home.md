@@ -132,6 +132,17 @@ Assim apresenta-se o diagrama de Caso de Uso do projeto.
 <img src="https://user-images.githubusercontent.com/28794961/40239943-cdaa8e4a-5a8d-11e8-8fc5-8ac8581c4aee.png" width="500" height="650"/>
   </p>
 
+## Protótipo de Telas do Sistemas
+
+Assim apresenta-se os protótipos de telas do sistema.
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/28794961/41383917-7b5e3fd0-6f49-11e8-8c5e-265310763722.png" width="700" height="450"/>
+</p>
+
+<p align="center">
+Tela principal da ficha de personagem</p>
+
 ## Cronograma
 
 <table>
@@ -175,6 +186,10 @@ Assim apresenta-se o diagrama de Caso de Uso do projeto.
 <td> </td><td> X </td><td> X </td><td> X </td><td> X </td><td> </td><td> </td><td> </td><td> </td><td> </td>
 </tr>
 <tr>
+<td> :computer: </td> 
+<td> Desenvolver Protótipos de Telas de Sistemas</td>
+<td> </td> <td> </td> <td> </td> <td> X </td> <td> </td><td> </td><td> </td><td> </td><td> </td><td> </td>
+</tr>
 <td>:computer:</td>
 <td> Estudar o Framework Laravel </td>
 <td> </td><td> X </td><td> X </td><td> X </td><td> X </td><td> X </td><td> X </td><td> X </td><td> </td><td> </td>
