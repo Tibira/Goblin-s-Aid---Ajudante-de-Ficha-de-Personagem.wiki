@@ -132,9 +132,25 @@ Assim apresenta-se o diagrama de Caso de Uso do projeto.
 <img src="https://user-images.githubusercontent.com/28794961/40239943-cdaa8e4a-5a8d-11e8-8fc5-8ac8581c4aee.png" width="500" height="650"/>
   </p>
 
+## Telas do Admin
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/28794961/41472384-ab72f4a6-708c-11e8-8b79-e51a127d02b9.png" width="1000" height="450"/>
+</p>
+
+<p align="center">
+Tela Inicial do Admin</p>
+
 ## Protótipo de Telas do Sistemas
 
 Assim apresenta-se os protótipos de telas do sistema.
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/28794961/41469192-bed690a2-7082-11e8-9450-2dc2c357c8ba.png" width="700" height="450"/>
+</p>
+
+<p align="center">
+Tela Inicial do usuário</p>
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/28794961/41383917-7b5e3fd0-6f49-11e8-8c5e-265310763722.png" width="700" height="450"/>
@@ -142,6 +158,7 @@ Assim apresenta-se os protótipos de telas do sistema.
 
 <p align="center">
 Tela principal da ficha de personagem</p>
+
 
 ## Cronograma
 
