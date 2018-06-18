@@ -134,8 +134,10 @@ Assim apresenta-se o diagrama de Caso de Uso do projeto.
 
 ## Telas do Admin
 
+Assim apresenta-se a tela inicial do Administrador
+
 <p align="center">
-<img src="https://user-images.githubusercontent.com/28794961/41472384-ab72f4a6-708c-11e8-8b79-e51a127d02b9.png" width="1000" height="450"/>
+<img src="https://user-images.githubusercontent.com/28794961/41472384-ab72f4a6-708c-11e8-8b79-e51a127d02b9.png" width="800" height="400"/>
 </p>
 
 <p align="center">
