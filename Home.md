@@ -195,17 +195,17 @@ Tela principal da ficha de personagem</p>
 <td> X </td> <td> X </td> <td> </td> <td> </td> <td> </td><td> </td><td> </td><td> </td><td> </td><td> </td>
 </tr>
 <tr> 
-<td>:computer:</td>
+<td>:thumbsup:</td>
 <td> Implementar do Banco de Dados </td>
 <td> </td><td> X </td><td> X </td><td> X </td><td> </td><td> </td><td> </td><td> X </td><td> X </td><td> </td>
 </tr>
 <tr>
-<td>:computer:</td>
+<td>:thumbsup:</td>
 <td> Desenvolver os CRUDs </td>
 <td> </td><td> X </td><td> X </td><td> X </td><td> X </td><td> </td><td> </td><td> </td><td> </td><td> </td>
 </tr>
 <tr>
-<td> :computer: </td> 
+<td> :thumbsup: </td> 
 <td> Desenvolver Protótipos de Telas de Sistemas</td>
 <td> </td> <td> </td> <td> </td> <td> X </td> <td> </td><td> </td><td> </td><td> </td><td> </td><td> </td>
 </tr>
