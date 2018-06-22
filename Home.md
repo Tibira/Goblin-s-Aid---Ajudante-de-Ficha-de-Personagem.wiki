@@ -15,6 +15,8 @@ Inicialmente o projeto será criado para suprir os requisitos da ficha do sistem
 
 # Introdução
 
+Para melhor entendimento do sistema, é necessário um pequeno conhecimento do jogo.
+
 ## _Role Playing Game_
 
 O _Role Playing Game (RPG)_ é um jogo onde cada jogador assume o papel de um personagem, não existe limites para o número de jogadores, entretanto só poderá haver um mestre.
@@ -41,11 +43,13 @@ A motivação para a criação dessa ferramenta é auxiliar os jogadores de _RPG
 
 Em entrevista com jogadores experientes de _RPG_, chegou-se a conclusão que o tempo médio para a criação de uma ficha para um jogador experiente é de **uma hora** e normalmente os jogadores inexperientes pedem ajuda para montar suas fichas, esse processo pode demorar **uma hora e meia**, se o jogador inexperiente for preencher a ficha sozinho, isso pode levar **um dia**.
 
-## Referencias
+## Referencial Teórico
 
-A empresa que desenvolveu o jogo na qual esse projeto foi baseado é de origem americana, a TSR, Inc foi responsável por publicar a primeira versão de _Dungeons and Dragons_ em 1974. Hoje em dia, a [_Wizards of the Coast_](http://company.wizards.com/) publica as mais novas versões, porém para esse projeto sera utilizado o [livro de regras do jogo](http://dnd.wizards.com/products/tabletop-games/rpg-products/rpg_playershandbook) como principal fonte de conteúdo.
+A empresa que desenvolveu o jogo na qual esse projeto foi baseado é de origem americana, a TSR, Inc foi responsável por publicar a primeira versão de _Dungeons and Dragons_ em 1974. Hoje em dia, a [_Wizards of the Coast_](http://company.wizards.com/) publica as mais novas versões, porém para esse projeto sera utilizado o [livro de regras](http://dnd.wizards.com/products/tabletop-games/rpg-products/rpg_playershandbook) de uma versão especifica do jogo como principal fonte de conteúdo.
 
 ## Objetivos
+
+Assim apresentam-se os objetivos:
 
 ### Geral
 
