@@ -148,7 +148,7 @@ Tela Inicial do Admin</p>
 Assim apresenta-se os protótipos de telas do sistema.
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/28794961/41469192-bed690a2-7082-11e8-9450-2dc2c357c8ba.png" width="700" height="450"/>
+<img src="https://user-images.githubusercontent.com/28794961/41469192-bed690a2-7082-11e8-9450-2dc2c357c8ba.png" width="600" height="400"/>
 </p>
 
 <p align="center">
@@ -205,13 +205,13 @@ Tela principal da ficha de personagem</p>
 <td> </td><td> X </td><td> X </td><td> X </td><td> X </td><td> </td><td> </td><td> </td><td> </td><td> </td>
 </tr>
 <tr>
-<td> :thumbsup: </td> 
-<td> Desenvolver Protótipos de Telas de Sistemas</td>
-<td> </td> <td> </td> <td> </td> <td> X </td> <td> </td><td> </td><td> </td><td> </td><td> </td><td> </td>
-</tr>
 <td>:computer:</td>
 <td> Estudar o Framework Laravel </td>
 <td> </td><td> X </td><td> X </td><td> X </td><td> X </td><td> X </td><td> X </td><td> X </td><td> </td><td> </td>
+</tr>
+<td> :thumbsup: </td> 
+<td> Desenvolver Protótipos de Telas de Sistemas</td>
+<td> </td> <td> </td> <td> </td> <td> X </td> <td> </td><td> </td><td> </td><td> </td><td> </td><td> </td>
 </tr>
 <tr>
 <td></td>
