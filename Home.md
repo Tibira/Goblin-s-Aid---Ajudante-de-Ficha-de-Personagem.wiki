@@ -5,6 +5,7 @@ ______
 ### Discente: Tibiriçá Oliveira dos Santos
 #### Email: tibirasantos3b@gmail.com
 #### Orientador: Prof. Esp. Dartagnan Dias de Farias.
+#### [Versão Beta do Sistema](https://goblinsaid.herokuapp.com/)
 
 ### Resumo
 
@@ -39,6 +40,10 @@ _____
 A motivação para a criação dessa ferramenta é auxiliar os jogadores de _RPG_ a construir, administrar e editar suas fichas mais rapidamente, sem perder tempo nem componentes importantes da jogatina.Como o _RPG_ de mesa usa, de uma forma geral, a imaginação e a memória dos jogadores e do mestre, alguns componentes serão perdidos se o tempo de pesquisa for muito grande. 
 
 Em entrevista com jogadores experientes de _RPG_, chegou-se a conclusão que o tempo médio para a criação de uma ficha para um jogador experiente é de **uma hora** e normalmente os jogadores inexperientes pedem ajuda para montar suas fichas, esse processo pode demorar **uma hora e meia**, se o jogador inexperiente for preencher a ficha sozinho, isso pode levar **um dia**.
+
+## Referencias
+
+A empresa que desenvolveu o jogo na qual esse projeto foi baseado é de origem americana, a TSR, Inc foi responsável por publicar a primeira versão de _Dungeons and Dragons_ em 1974. Hoje em dia, a [_Wizards of the Coast_](http://company.wizards.com/) publica as mais novas versões, porém para esse projeto sera utilizado o [livro de regras do jogo](http://dnd.wizards.com/products/tabletop-games/rpg-products/rpg_playershandbook) como principal fonte de conteúdo.
 
 ## Objetivos
 
@@ -155,7 +160,7 @@ Assim apresenta-se os protótipos de telas do sistema.
 Tela Inicial do usuário</p>
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/28794961/41383917-7b5e3fd0-6f49-11e8-8c5e-265310763722.png" width="700" height="450"/>
+<img src="https://user-images.githubusercontent.com/28794961/41383917-7b5e3fd0-6f49-11e8-8c5e-265310763722.png" width="600" height="400"/>
 </p>
 
 <p align="center">
@@ -224,7 +229,7 @@ Tela principal da ficha de personagem</p>
 <td> </td> <td> </td> <td> </td> <td> X </td> <td> </td><td> </td><td> </td><td> </td><td> </td><td> </td>
 </tr>
 <tr>
-<td>:computer:</td>
+<td>:thumbsup:</td>
 <td> Hospedar Sistema </td>
 <td> </td><td> </td><td> </td><td> X </td><td> X </td><td> </td><td> </td><td> </td><td> </td><td> </td>
 </tr>
