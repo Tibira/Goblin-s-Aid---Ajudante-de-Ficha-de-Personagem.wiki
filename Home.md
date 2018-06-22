@@ -209,9 +209,29 @@ Tela principal da ficha de personagem</p>
 <td> Estudar o Framework Laravel </td>
 <td> </td><td> X </td><td> X </td><td> X </td><td> X </td><td> X </td><td> X </td><td> X </td><td> </td><td> </td>
 </tr>
+<tr>
+<td>:computer:</td>
+<td> Estudar a linguagem Java para Android </td>
+<td> </td> <td> </td> <td> X </td><td> X </td><td> X </td><td> </td><td> X</td><td> X </td><td> X </td><td> </td>
+</tr>
+<tr>
+<td>:warning:</td>
+<td> Fazer comunicação App/Web </td>
+<td> </td> <td> </td> <td> X </td><td> X </td><td> X </td><td> </td><td> </td><td> </td><td> </td><td> </td>
+</tr> 
 <td> :thumbsup: </td> 
 <td> Desenvolver Protótipos de Telas de Sistemas</td>
 <td> </td> <td> </td> <td> </td> <td> X </td> <td> </td><td> </td><td> </td><td> </td><td> </td><td> </td>
+</tr>
+<tr>
+<td>:computer:</td>
+<td> Hospedar Sistema </td>
+<td> </td><td> </td><td> </td><td> X </td><td> X </td><td> </td><td> </td><td> </td><td> </td><td> </td>
+</tr>
+<tr>
+<td></td>
+<td> Realizar Testes e Correções </td>
+<td> </td><td> </td><td> </td><td> </td><td> </td><td> X </td><td> X </td><td> X </td><td> X </td><td> X </td>
 </tr>
 <tr>
 <td></td>
@@ -219,34 +239,11 @@ Tela principal da ficha de personagem</p>
 <td> </td><td> </td><td> </td><td> </td><td> </td><td> X </td><td> X </td><td> X </td><td> X </td><td> </td>
 </tr>
 <tr>
-<td>:computer:</td>
-<td> Estudar a linguagem Java para Android </td>
-<td> </td> <td> </td> <td> X </td><td> X </td><td> X </td><td> </td><td> X</td><td> X </td><td> X </td><td> </td>
-</tr>
-<tr>
-<td></td>
-<td> Estudar a API de conversação </td>
-<td> </td> <td> </td> <td> </td> <td> </td> <td> </td><td> </td><td> </td><td> X </td><td> X </td><td> </td>
-</tr>
-<tr>
-<td>:warning:</td>
-<td> Fazer comunicação App/Web </td>
-<td> </td> <td> </td> <td> X </td><td> X </td><td> X </td><td> </td><td> </td><td> </td><td> </td><td> </td>
-</tr>
 <td></td>
 <td> Implementar Aplicativo </td>
 <td> </td> <td> </td> <td> </td><td> </td><td> </td><td> </td><td> </td><td> X </td><td> X </td><td> </td>
 </tr>
-<tr>
-<td></td>
-<td> Realizar Testes e Correções </td>
-<td> </td><td> </td><td> </td><td> </td><td> X </td><td> X </td><td> X </td><td> X </td><td> X </td><td> X </td>
-</tr>
-<tr>
-<td>:computer:</td>
-<td> Hospedar Sistema </td>
-<td> </td><td> </td><td> </td><td> X </td><td> X </td><td> </td><td> </td><td> </td><td> </td><td> </td>
-</tr>
+
 
 </table>
 
