@@ -1,6 +1,9 @@
 ![Logo Fecomercio SENAC](http://www.senacrs.com.br/imagens/logo_fecomercio_senac.png)
 ______
-# Goblin's Aid - Ajudante de Ficha de RPG
+# Goblin's Aid - Ajudante de Ficha de RPG 
+<p align="center">
+<img src="https://user-images.githubusercontent.com/28794961/41848186-ff8e4b44-7852-11e8-97eb-5b98b00725e1.png" width="400" height="350"/> Protótipo de logo
+</p>
 
 ### Discente: Tibiriçá Oliveira dos Santos
 #### Email: tibirasantos3b@gmail.com
@@ -47,6 +50,16 @@ Em entrevista com jogadores experientes de _RPG_, chegou-se a conclusão que o t
 
 A empresa que desenvolveu o jogo na qual esse projeto foi baseado é de origem americana, a TSR, Inc foi responsável por publicar a primeira versão de _Dungeons and Dragons_ em 1974. Hoje em dia, a [_Wizards of the Coast_](http://company.wizards.com/) publica as mais novas versões, porém para esse projeto sera utilizado o [livro de regras](http://dnd.wizards.com/products/tabletop-games/rpg-products/rpg_playershandbook) de uma versão especifica do jogo como principal fonte de conteúdo.
 
+### Sistemas Similares
+
+O sistema mais conhecido para montar uma ficha de personagem é o sistema _Roll 20_, nele o usuário é capaz de criar uma mesa e convidar jogadores para ela, o mestre é capaz de definir o modelo de ficha que vai ser utilizada dentre uma grande variedade, pode montar as fichas dos NPCs e dos monstros, montar mapas e colocar musica. O usuário pode criar sua ficha, rolar dados e se mover pelo senário criado pelo mestre.
+
+O sistema _Roll 20_ é um sistema completo de criação e administração de fichas, porém ele é mais aproveitado em partidas onde os jogadores não se encontram presencialmente, o que não é o foco desse projeto. Esse projeto tem o intuito de ajudar os jogadores que se encontram presencialmente, auxiliando os jogadores de uma forma rápida e simples.
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/28794961/41848622-64d271be-7854-11e8-84ad-f4f951a8842c.jpeg" width="600" height="200"/>
+  </p>
+
 ## Objetivos
 
 Assim apresentam-se os objetivos:
@@ -74,6 +87,8 @@ Os objetivos específicos desse projeto são:
 
 ## Requisitos
 
+Assim apresenta-se os requisitos:
+
 ### Funcionais
 
 Abaixo é apresentado os requisitos funcionais do sistema.
@@ -81,7 +96,7 @@ Abaixo é apresentado os requisitos funcionais do sistema.
 * [RF 01] O administrador poderá gerenciar os usuários
 
 * [RF 02] O administrador poderá apenas ver as fichas de RPG dos usuários
-* [RF 03] O administrador poderá gerenciar as informações cadastradas no banco de dados
+* **[RF 03] O administrador poderá gerenciar as informações cadastradas no banco de dados**
 * [RF 04] O usuário poderá criar fichas de RPG seguindo certas limitações (Regras do Jogo)
 * [RF 05] O usuário poderá editar suas fichas de RPG
 * [RF 06] O usuário poderá administrar suas fichas de RPG
@@ -90,7 +105,7 @@ Abaixo é apresentado os requisitos funcionais do sistema.
 * [RF 09] O administrador será logado por uma tela de autenticação diferente da tela do usuário
 * [RF 10] O usuário do aplicativo terá uma área de pesquisa por voz ou por texto
 * [RF 11] O usuário web terá uma barra de pesquisa para a procura de informações
-* [RF 12] O administrador poderá adicionar novas informações ao banco de dados
+* **[RF 12] O administrador poderá adicionar novas informações ao banco de dados**
 
 
 ### Não-Funcionais
@@ -172,6 +187,8 @@ Tela principal da ficha de personagem</p>
 
 
 ## Cronograma
+
+Assim apresenta-se o cronograma.
 
 <table>
 <tr>
@@ -265,3 +282,10 @@ Tela principal da ficha de personagem</p>
 X - Tempo estimado para realizar a atividade
 
 :computer: - Em desenvolvimento
+
+## Referências
+* [Roll 20](https://roll20.net/)
+* [Laravel](https://laravel.com/docs/5.6)
+* [Android Studios](https://developer.android.com/docs/?hl=pt-br)
+* [MySQL](https://dev.mysql.com/doc/)
+* [Livro de regras] TEAM, Wizards RPG. USA: TSR, Inc, 2014.
