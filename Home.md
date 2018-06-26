@@ -322,8 +322,13 @@ X - Tempo estimado para realizar a atividade
 :computer: - Em desenvolvimento
 
 ## Referências
+
 [Roll 20](https://roll20.net/)
+
 [Laravel](https://laravel.com/docs/5.6)
+
 [Android Studios](https://developer.android.com/docs/?hl=pt-br)
+
 [MySQL](https://dev.mysql.com/doc/)
+
 [Livro de regras] TEAM, Wizards RPG, Player's Handbook. USA: TSR, Inc, 2014.
