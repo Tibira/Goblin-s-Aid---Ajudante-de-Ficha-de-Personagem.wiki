@@ -26,6 +26,8 @@ O _Role Playing Game (RPG)_ é um jogo onde cada jogador assume o papel de um pe
 
 Normalmente os jogadores e o mestre se encontram presencialmente para jogar, esses encontros são chamados de Mesa, em cada mesa é contada uma história, um conjunto de histórias é chamada de Aventura.
 
+A temática mais comum para os jogos de _RPG_ é a idade média misturada com fantasia, mas existe uma variedade de temas para jogar, como _cyberpunk_(ambiente futurístico pós-apocalíptico) ou até mesmo histórico (segunda guerra mundial, imperialismo, revolução industrial, etc).
+
 ### Mestre
 
 O mestre é responsável por narrar o jogo, é ele quem vai colocar inimigos no caminho dos jogadores, montar armadilhas, descrever o ambiente, controlar os _NPCs (Non Playable Charater)_, etc.
@@ -50,15 +52,11 @@ Em entrevista com jogadores experientes de _RPG_, chegou-se a conclusão que o t
 
 A empresa que desenvolveu o jogo na qual esse projeto foi baseado é de origem americana, a TSR, Inc foi responsável por publicar a primeira versão de _Dungeons and Dragons_ em 1974. Hoje em dia, a [_Wizards of the Coast_](http://company.wizards.com/) publica as mais novas versões. O _D&D Next_ é a mais nova versão do sistema, cerca de 175.000 pessoas participaram da versão de teste, atualmente o numero de jogadores é o mais alto de todos os tempos.
 
-
-
 Para esse projeto sera utilizado o [livro de regras](http://dnd.wizards.com/products/tabletop-games/rpg-products/rpg_playershandbook) de uma versão especifica do jogo como principal fonte de conteúdo.
-
-
 
 ### Sistemas Similares
 
-O sistema mais conhecido para montar uma ficha de personagem é o sistema _Roll 20_, nele o usuário é capaz de criar uma mesa e convidar jogadores para ela, o mestre é capaz de definir o modelo de ficha que vai ser utilizada dentre uma grande variedade, pode montar as fichas dos NPCs e dos monstros, montar mapas e colocar musica. O usuário pode criar sua ficha, rolar dados e se mover pelo senário criado pelo mestre.
+O sistema on-line mais conhecido para montar uma ficha de personagem é o _Roll 20_, nele o usuário é capaz de criar uma mesa e convidar jogadores para ela, o mestre é capaz de definir o modelo de ficha que vai ser utilizada dentre uma grande variedade, pode montar as fichas dos _NPCs_ e dos monstros, montar mapas e colocar musica. O jogador pode criar sua ficha, rolar dados e se mover pelo senário criado pelo mestre.
 
 O sistema _Roll 20_ é um sistema completo de criação e administração de fichas, porém ele é mais aproveitado em partidas onde os jogadores não se encontram presencialmente, o que não é o foco desse projeto. Esse projeto tem o intuito de ajudar os jogadores que se encontram presencialmente, auxiliando os jogadores de uma forma rápida e simples.
 
@@ -154,6 +152,30 @@ Assim apresenta-se o diagrama ER do projeto.
 <img src="https://user-images.githubusercontent.com/28794961/40239970-e1b8c6f4-5a8d-11e8-8604-56a52f7fe1aa.png" width="1000" height="900"/>
   </p>
 
+### Descrição das principais tabelas
+
+As principais tabelas são as seguintes:
+
+1) **Ficha**
+
+A ficha é onde vão se encontrar as informações do personagem, nela temos as informações básicas do personagem, como tendencia, nível, pontos de vida, quantidade de dinheiro, etc.
+
+2) **User**
+
+O user (usuário) é contem as informações necessárias para fazer o login e se ligar com suas fichas.
+
+3) **Definições**
+
+Aqui encontra-se as respostas das perguntas que não podem ser respondidas pelas "definições" das outras tabelas.
+
+4) **Equipamentos**
+
+Onde todas as armas, armaduras e itens vão ser registrados para cada personagem
+
+5) **Numero de magias**
+
+Onde ficam armazenadas o numero de magias de cada classe conforme seu nível.
+
 ## Diagrama de Caso de Uso
 
 Assim apresenta-se o diagrama de Caso de Uso do projeto.
@@ -169,6 +191,16 @@ Assim apresenta-se a tela inicial do Administrador
 <p align="center">
 <img src="https://user-images.githubusercontent.com/28794961/41472384-ab72f4a6-708c-11e8-8b79-e51a127d02b9.png" width="800" height="400"/>
 </p>
+
+### Descrição dos atores
+
+* **Administrador**
+
+Responsável por cuidar das informações do sistema e monitorar as atividades
+
+* **Usuário**
+
+O usuário poderá criar sua ficha, administra-la e fazer perguntas ao sistema.
 
 <p align="center">
 Tela Inicial do Admin</p>
@@ -290,8 +322,8 @@ X - Tempo estimado para realizar a atividade
 :computer: - Em desenvolvimento
 
 ## Referências
-* [Roll 20](https://roll20.net/)
-* [Laravel](https://laravel.com/docs/5.6)
-* [Android Studios](https://developer.android.com/docs/?hl=pt-br)
-* [MySQL](https://dev.mysql.com/doc/)
-* [Livro de regras] TEAM, Wizards RPG. USA: TSR, Inc, 2014.
+[Roll 20](https://roll20.net/)
+[Laravel](https://laravel.com/docs/5.6)
+[Android Studios](https://developer.android.com/docs/?hl=pt-br)
+[MySQL](https://dev.mysql.com/doc/)
+[Livro de regras] TEAM, Wizards RPG, Player's Handbook. USA: TSR, Inc, 2014.
