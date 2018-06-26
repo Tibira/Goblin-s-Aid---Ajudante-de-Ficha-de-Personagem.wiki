@@ -325,12 +325,10 @@ X - Tempo estimado para realizar a atividade
 
 ## Referências
 
-[Roll 20](https://roll20.net/)
+Segue os documentos e o site de referencia.
 
-[Laravel](https://laravel.com/docs/5.6)
+Roll 20. Disponível em: <https://roll20.net/>. Acesso em: 20 mar. 2018.
 
-[Android Studios](https://developer.android.com/docs/?hl=pt-br)
-
-[MySQL](https://dev.mysql.com/doc/)
+FAN CONTENT POLICY. Disponível em: <http://company.wizards.com/pt-br/node/1321>. Acesso em: 01 abr. 2018.
 
 [Livro de regras] TEAM, Wizards RPG, Player's Handbook. USA: TSR, Inc, 2014.
