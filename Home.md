@@ -184,15 +184,9 @@ Assim apresenta-se o diagrama de Caso de Uso do projeto.
 <img src="https://user-images.githubusercontent.com/28794961/40239943-cdaa8e4a-5a8d-11e8-8fc5-8ac8581c4aee.png" width="500" height="650"/>
   </p>
 
-## Telas do Admin
-
-Assim apresenta-se a tela inicial do Administrador
-
-<p align="center">
-<img src="https://user-images.githubusercontent.com/28794961/41472384-ab72f4a6-708c-11e8-8b79-e51a127d02b9.png" width="800" height="400"/>
-</p>
-
 ### Descrição dos atores
+
+Os atores se dividem em duas categorias:
 
 * **Administrador**
 
@@ -201,6 +195,14 @@ Responsável por cuidar das informações do sistema e monitorar as atividades
 * **Usuário**
 
 O usuário poderá criar sua ficha, administra-la e fazer perguntas ao sistema.
+
+## Telas do Admin
+
+Assim apresenta-se a tela inicial do Administrador
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/28794961/41472384-ab72f4a6-708c-11e8-8b79-e51a127d02b9.png" width="800" height="400"/>
+</p>
 
 <p align="center">
 Tela Inicial do Admin</p>
