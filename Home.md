@@ -331,4 +331,4 @@ Roll 20. Disponível em: <https://roll20.net/>. Acesso em: 20 mar. 2018.
 
 FAN CONTENT POLICY. Disponível em: <http://company.wizards.com/pt-br/node/1321>. Acesso em: 01 abr. 2018.
 
-[Livro de regras] TEAM, Wizards RPG, Player's Handbook. USA: TSR, Inc, 2014.
+TEAM, Wizards RPG. Player's Handbook. USA: TSR, Inc, 2014.
