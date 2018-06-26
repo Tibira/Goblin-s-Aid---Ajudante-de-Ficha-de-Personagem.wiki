@@ -48,7 +48,13 @@ Em entrevista com jogadores experientes de _RPG_, chegou-se a conclusão que o t
 
 ## Referencial Teórico
 
-A empresa que desenvolveu o jogo na qual esse projeto foi baseado é de origem americana, a TSR, Inc foi responsável por publicar a primeira versão de _Dungeons and Dragons_ em 1974. Hoje em dia, a [_Wizards of the Coast_](http://company.wizards.com/) publica as mais novas versões, porém para esse projeto sera utilizado o [livro de regras](http://dnd.wizards.com/products/tabletop-games/rpg-products/rpg_playershandbook) de uma versão especifica do jogo como principal fonte de conteúdo.
+A empresa que desenvolveu o jogo na qual esse projeto foi baseado é de origem americana, a TSR, Inc foi responsável por publicar a primeira versão de _Dungeons and Dragons_ em 1974. Hoje em dia, a [_Wizards of the Coast_](http://company.wizards.com/) publica as mais novas versões. O _D&D Next_ é a mais nova versão do sistema, cerca de 175.000 pessoas participaram da versão de teste, atualmente o numero de jogadores é o mais alto de todos os tempos.
+
+
+
+Para esse projeto sera utilizado o [livro de regras](http://dnd.wizards.com/products/tabletop-games/rpg-products/rpg_playershandbook) de uma versão especifica do jogo como principal fonte de conteúdo.
+
+
 
 ### Sistemas Similares
 
