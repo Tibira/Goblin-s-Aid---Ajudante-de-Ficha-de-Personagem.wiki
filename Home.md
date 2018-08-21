@@ -54,9 +54,9 @@ A empresa que desenvolveu o jogo na qual esse projeto foi baseado é de origem a
 
 Para esse projeto sera utilizado o [livro de regras](http://dnd.wizards.com/products/tabletop-games/rpg-products/rpg_playershandbook) de uma versão especifica do jogo como principal fonte de conteúdo.
 
-### Sistemas Similares
+### Sistema Similar
 
-O sistema on-line mais conhecido para montar uma ficha de personagem é o _Roll 20_, nele o usuário é capaz de criar uma mesa e convidar jogadores para ela, o mestre é capaz de definir o modelo de ficha que vai ser utilizada dentre uma grande variedade, pode montar as fichas dos _NPCs_ e dos monstros, montar mapas e colocar musica. O jogador pode criar sua ficha, rolar dados e se mover pelo senário criado pelo mestre.
+O sistema on-line mais conhecido para montar uma ficha de personagem é o _Roll 20_, nele o usuário é capaz de criar uma mesa e convidar jogadores para ela, o mestre é capaz de definir o modelo de ficha que vai ser utilizada dentre uma grande variedade, pode montar as fichas dos _NPCs_(os _Non Playable Character_, ou personagens não jogáveis) e dos monstros, montar mapas e colocar musica. O jogador pode criar sua ficha, rolar dados e se mover pelo senário criado pelo mestre.
 
 O sistema _Roll 20_ é um sistema completo de criação e administração de fichas, porém ele é mais aproveitado em partidas onde os jogadores não se encontram presencialmente, o que não é o foco desse projeto. Esse projeto tem o intuito de ajudar os jogadores que se encontram presencialmente, auxiliando os jogadores de uma forma rápida e simples.
 
@@ -137,12 +137,17 @@ As tecnologias que utilizarei no sistema serão:
 ### Linguagens de programação
 Segue as linguagens de programação utilizadas para a realização desse projeto.
 
-<p>
 <img src="https://user-images.githubusercontent.com/28794961/39816853-df4ed7fe-5372-11e8-9f1d-82d01c0d151e.png"   width="120" height="75"/> 
-<img src="https://user-images.githubusercontent.com/28794961/39816779-9cb47606-5372-11e8-88c9-0aec50d318a5.png"   width="100" height="75"/> 
-<img src="https://user-images.githubusercontent.com/28794961/39817228-f0ce7c4a-5373-11e8-8d90-338e06383cd8.jpg"   width="100" height="75"/> 
+
+Estou utilizando [Java](https://www.java.com/pt_BR/) para implementar o aplicativo
+
+<img src="https://http2.mlstatic.com/codigo-fonte-prontos-html-css-javascript-e-php-D_NQ_NP_763504-MLB27054835851_032018-F.jpg"   width="150" height="90"/> 
+
+Estou utilizando [HTML](https://developer.mozilla.org/pt-BR/docs/Web/HTML/HTML5), [CSS](https://developer.mozilla.org/pt-BR/docs/Web/CSS/CSS3) e [Javascript](https://www.javascript.com/) como a principal forma de desenvolver a aplicação web.
+
 <img src="https://user-images.githubusercontent.com/28794961/39816914-0d970488-5373-11e8-8a5d-fa9d0a3a22c1.png"   width="90" height="75"/> 
-  </p>
+
+Para manipular o banco de dados, estou utilizando o [MySQL](https://www.mysql.com/)
 
 ## Diagrama ER
 
@@ -150,7 +155,7 @@ Assim apresenta-se o diagrama ER do projeto.
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/28794961/40239970-e1b8c6f4-5a8d-11e8-8604-56a52f7fe1aa.png" width="1000" height="900"/>
-  </p>
+</p>
 
 ### Descrição das principais tabelas
 
