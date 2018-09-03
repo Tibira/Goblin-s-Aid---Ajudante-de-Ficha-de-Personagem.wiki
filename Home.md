@@ -58,7 +58,7 @@ Para esse projeto sera utilizado o [livro de regras](http://dnd.wizards.com/prod
 
 O sistema on-line mais conhecido para montar uma ficha de personagem é o _Roll 20_, nele o usuário é capaz de criar uma mesa e convidar jogadores para ela, o mestre é capaz de definir o modelo de ficha que vai ser utilizada dentre uma grande variedade, pode montar as fichas dos _NPCs_(os _Non Playable Character_, ou personagens não jogáveis) e dos monstros, montar mapas e colocar musica. O jogador pode criar sua ficha, rolar dados e se mover pelo senário criado pelo mestre.
 
-O sistema _Roll 20_ é um sistema completo de criação e administração de fichas, porém ele é mais aproveitado em partidas onde os jogadores não se encontram presencialmente, o que não é o foco desse projeto. Esse projeto tem o intuito de ajudar os jogadores que se encontram presencialmente, auxiliando os jogadores de uma forma rápida e simples.
+O sistema _Roll 20_ é um sistema completo de criação e administração de fichas, tendo mais ferramentas que o _Goblin's Aid_, porém ele é mais aproveitado em partidas onde os jogadores não se encontram presencialmente, o que não é o foco desse projeto. Esse projeto tem o intuito de ajudar os jogadores que se encontram presencialmente, auxiliando os jogadores de uma forma rápida e simples.
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/28794961/41848622-64d271be-7854-11e8-84ad-f4f951a8842c.jpeg" width="600" height="200"/>
@@ -72,6 +72,8 @@ Assim apresentam-se os objetivos:
 
 O objetivo geral é entregar ao público uma ferramenta em português que ajude os usuários a completar e administrar suas fichas de _RPG_ com rapidez e clareza. O sistema também permitirá a pesquisa de elementos do jogo e da ficha de forma mais clara e que o usuário possa acessar do _Smartphone_ as mesmas informações do sistema web.
 
+O desafio maior desse projeto é resumir de uma forma transparente ao usuário a quantidade de informações e possibilidades dentro da criação de uma ficha de personagem.
+
 ### Específicos
 
 Os objetivos específicos desse projeto são:
@@ -80,10 +82,10 @@ Os objetivos específicos desse projeto são:
 
 * Desenvolver diagrama ER
 * Implementar banco de dados
-* Estudar o Framework _Laravel_
-* Desenvolver área administrativa
+* Aprofundar o estudo do Framework _Laravel_
+* **Desenvolver área administrativa**
 * Desenvolver área do usuários
-* Estudar a linguagem de programação Android
+* Aprofundar o estudo da linguagem de programação Android
 * Estudar a API de conversação
 * Desenvolver aplicativo em Android
 * Realizar testes e correções
