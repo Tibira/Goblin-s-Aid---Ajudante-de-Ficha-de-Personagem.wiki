@@ -83,7 +83,7 @@ Os objetivos específicos desse projeto são:
 * Desenvolver diagrama ER
 * Implementar banco de dados
 * Aprofundar o estudo do Framework _Laravel_
-* **Desenvolver área administrativa**
+* Desenvolver área administrativa
 * Desenvolver área do usuários
 * Aprofundar o estudo da linguagem de programação Android
 * Estudar a API de conversação
